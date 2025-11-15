@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='80'>🎡</text></svg>" />
+  <title>DevRoulette - MVP</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <!-- HEADER CON STATS -->
+    <header class="header">
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-label">Puntos</span>
+          <span class="stat-value" id="score">0</span>
+        </div>
+      </div>
+      <h1>🎡 DevRoulette</h1>
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-label">Vidas</span>
+          <div class="lives-container" id="livesContainer">
+            <span class="heart">❤️</span>
+            <span class="heart">❤️</span>
+            <span class="heart">❤️</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- GAME AREA -->
+    <section class="game-area" id="gameArea">
+      <!-- LEFT: WHEEL -->
+      <div class="wheel-section">
+        <div class="ninja-container" id="ninjaContainer">🥷</div>
+        <div class="wheel-wrap">
+          <div class="wheel-outer-ring"></div>
+          <div class="wheel-lights" id="wheelLights"></div>
+          <div id="wheel" class="wheel"></div>
+          <div class="pointer">▼</div>
+          <button id="spinBtn" class="spin-btn">SPIN</button>
+        </div>
+        <div class="category-info" id="categoryName">Categoría: —</div>
+      </div>
+
+      <!-- RIGHT: SIDEBAR -->
+      <aside class="sidebar">
+         <div class="sidebar-card">
+          <h3 class="sidebar-title">🎯 Objetivo</h3>
+          <div class="sidebar-content">
+            Acumula <strong>5 puntos</strong> para ganar, o perderás con <strong>0 vidas</strong>.
+          </div>
+        </div>
+        <div class="sidebar-card">
+          <h3 class="sidebar-title">💡 Categorías</h3>
+          <div class="sidebar-content" id="categoriesList">Cargando...</div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- QUESTION MODAL -->
+    <div id="questionModal" class="modal hidden">
+      <div class="modal-overlay"></div>
+      <section id="questionSection" class="question-card">
+        <div class="question-header">
+          <h2 id="questionTitle">Pregunta</h2>
+          <div class="timer-bar"><div id="timerFill"></div></div>
+        </div>
+        <div id="options" class="options"></div>
+        <div class="question-actions">
+          <button id="nextBtn" class="btn hidden">Siguiente</button>
+        </div>
+      </section>
+    </div>
+
+    <!-- RESULT SCREEN MODAL -->
+    <div id="resultModal" class="modal hidden">
+      <div class="modal-overlay"></div>
+      <section id="resultSection" class="result">
+        <h2 id="resultTitle">¡Ganaste!</h2>
+        <div id="resultAvatar" class="avatar">🥷</div>
+        <div class="result-stats">
+          <div class="result-stat">
+            <div class="result-stat-label">Puntos</div>
+            <div class="result-stat-value" id="resultScore">0</div>
+          </div>
+          <div class="result-stat">
+            <div class="result-stat-label">Vidas Restantes</div>
+            <div class="result-stat-value" id="resultLives">0</div>
+          </div>
+        </div>
+        <p class="result-text" id="resultText"></p>
+        <button id="restartBtn" class="btn">🔄 Jugar de Nuevo</button>
+      </section>
+    </div>
+
+    <footer>
+      <small>DevRoulette MVP — HTML/CSS/JS | 2025</small>
+    </footer>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

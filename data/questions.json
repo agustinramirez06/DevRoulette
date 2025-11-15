@@ -1,0 +1,2403 @@
+[
+  {
+    "name": "Angular",
+    "color": "#0D1B2A",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "¿Qué es un componente en Angular?",
+        "options": [
+          "Una directiva",
+          "Un servicio",
+          "Una unidad reutilizable con plantilla y lógica",
+          "Una librería externa"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "q2",
+        "text": "¿Cuál es la extensión de los archivos de componente en Angular?",
+        "options": [
+          ".component.js",
+          ".component.ts",
+          ".angular.ts",
+          ".ts"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "q3",
+        "text": "¿Cuál es el decorador para crear un componente en Angular?",
+        "options": [
+          "@Service",
+          "@Component",
+          "@Directive",
+          "@Module"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular1",
+        "text": "¿Qué comando se utiliza para crear un nuevo proyecto en Angular?",
+        "options": [
+          "ng init project",
+          "ng new project",
+          "ng generate project",
+          "ng create project"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular2",
+        "text": "¿Qué es un componente en Angular?",
+        "options": [
+          "Una función reutilizable",
+          "Una unidad de prueba",
+          "Una parte de la interfaz con su lógica asociada",
+          "Un archivo de configuración"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "angular3",
+        "text": "¿Cuál es el decorador que define un componente en Angular?",
+        "options": [
+          "@Service",
+          "@NgModule",
+          "@Component",
+          "@Directive"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "angular4",
+        "text": "¿Qué archivo contiene la configuración principal de un proyecto Angular?",
+        "options": [
+          "package.json",
+          "main.ts",
+          "angular.json",
+          "config.ts"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "angular5",
+        "text": "¿Para qué sirve *ngFor en Angular?",
+        "options": [
+          "Para repetir estilos",
+          "Para recorrer listas y renderizar elementos",
+          "Para validar formularios",
+          "Para traducir textos automáticamente"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular6",
+        "text": "¿Cuál es la forma correcta de interpolar una variable en HTML?",
+        "options": [
+          "[variable]",
+          "{{ variable }}",
+          "(variable)",
+          "<variable>"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular7",
+        "text": "¿Qué comando compila la aplicación para producción?",
+        "options": [
+          "ng build --prod",
+          "ng compile",
+          "npm run deploy",
+          "ng serve --prod"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "angular8",
+        "text": "¿Qué módulo se debe importar para usar formularios reactivos?",
+        "options": [
+          "HttpClientModule",
+          "ReactiveFormsModule",
+          "FormsModule",
+          "CommonModule"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular9",
+        "text": "¿Qué se usa para comunicarse con una API en Angular?",
+        "options": [
+          "ApiModule",
+          "HttpService",
+          "HttpClient",
+          "ApiClient"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "angular10",
+        "text": "¿Qué comando genera un componente?",
+        "options": [
+          "ng g service",
+          "ng generate element",
+          "ng g c nombre",
+          "ng create component"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "angular11",
+        "text": "¿Qué es un servicio en Angular?",
+        "options": [
+          "Un componente especial",
+          "Una clase para lógica reutilizable",
+          "Un archivo HTML adicional",
+          "Un módulo de enrutamiento"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular12",
+        "text": "¿Cuál decorador identifica un servicio?",
+        "options": [
+          "@NgService",
+          "@Injector",
+          "@Service",
+          "@Injectable"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "angular13",
+        "text": "¿Para qué sirve *ngIf?",
+        "options": [
+          "Para repetir elementos",
+          "Para aplicar estilos condicionales",
+          "Para renderizar elementos condicionalmente",
+          "Para conectar componentes"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "angular14",
+        "text": "¿Qué archivo arranca la aplicación Angular?",
+        "options": [
+          "main.ts",
+          "index.html",
+          "app.module.ts",
+          "app.component.ts"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "angular15",
+        "text": "¿Qué módulo controla el enrutamiento en Angular?",
+        "options": [
+          "RouterModule",
+          "RoutesModule",
+          "NavigationModule",
+          "LinkModule"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "angular16",
+        "text": "¿Qué es un pipe en Angular?",
+        "options": [
+          "Una estructura repetitiva",
+          "Una función que transforma valores",
+          "Un interceptor de errores",
+          "Una directiva estructural"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular17",
+        "text": "¿Qué pipe convierte texto a mayúsculas?",
+        "options": [
+          "text",
+          "upper",
+          "uppercase",
+          "toUpper"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "angular18",
+        "text": "¿Qué es un módulo (module) en Angular?",
+        "options": [
+          "Una directiva que cambia estilos",
+          "Una colección lógica de componentes, servicios y pipes",
+          "Un archivo de configuración del servidor",
+          "Una clase de prueba"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular19",
+        "text": "¿Qué comando inicia el servidor de desarrollo?",
+        "options": [
+          "npm start",
+          "ng serve",
+          "ng dev",
+          "serve angular"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular20",
+        "text": "¿Dónde se definen las rutas en Angular?",
+        "options": [
+          "main.ts",
+          "app.component.ts",
+          "app-routing.module.ts",
+          "router.config.ts"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "angular21",
+        "text": "¿Qué ciclo de vida se ejecuta al iniciar un componente?",
+        "options": [
+          "ngOnInit",
+          "ngStart",
+          "ngCreate",
+          "onLoad"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "angular22",
+        "text": "¿Qué se utiliza para compartir datos entre componentes padre e hijo?",
+        "options": [
+          "@Injectable",
+          "@Input y @Output",
+          "Services",
+          "Pipes"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular23",
+        "text": "¿Cómo se establece un enlace de propiedad en Angular?",
+        "options": [
+          "(propiedad)",
+          "[propiedad]",
+          "{{ propiedad }}",
+          "<propiedad>"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular24",
+        "text": "¿Cómo se escucha un evento en Angular?",
+        "options": [
+          "{{ evento }}",
+          "[evento]",
+          "(evento)",
+          "event:evento"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "angular25",
+        "text": "¿Qué servicio maneja navegación programática?",
+        "options": [
+          "HttpClient",
+          "Router",
+          "Navigator",
+          "RouteService"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular26",
+        "text": "¿Qué método del Router permite navegar?",
+        "options": [
+          "go()",
+          "navigateTo()",
+          "navigate()",
+          "route()"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "angular27",
+        "text": "¿Qué arquitectura sigue Angular?",
+        "options": [
+          "MVC",
+          "MVVM",
+          "Component-Based",
+          "SPA basada en templates"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "angular28",
+        "text": "¿Qué comando genera un servicio?",
+        "options": [
+          "ng g s nombre",
+          "ng generate api",
+          "ng new service",
+          "ng create service"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "angular29",
+        "text": "¿Qué archivo lista todos los módulos instalados con npm?",
+        "options": [
+          "angular.json",
+          "package.json",
+          "tsconfig.json",
+          "modules.json"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular30",
+        "text": "¿Para qué sirve el archivo tsconfig.json?",
+        "options": [
+          "Configurar TypeScript",
+          "Configurar rutas",
+          "Configurar variables de ambiente",
+          "Configurar estilos globales"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "angular31",
+        "text": "¿Qué herramienta incorpora Angular para pruebas unitarias?",
+        "options": [
+          "Mocha",
+          "Jasmine",
+          "Vitest",
+          "Playwright"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular32",
+        "text": "¿Qué estructura usa Angular para manejar observables?",
+        "options": [
+          "Promises",
+          "Streams",
+          "RxJS",
+          "AsyncTasks"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "angular33",
+        "text": "¿Qué operador RxJS se usa para transformar valores?",
+        "options": [
+          "tap",
+          "map",
+          "filter",
+          "reduce"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular34",
+        "text": "¿Qué permite la directiva ngClass?",
+        "options": [
+          "Usar clases inline",
+          "Asignar clases dinámicas",
+          "Cambiar el id dinámicamente",
+          "Renderizar componentes"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular35",
+        "text": "¿Qué permite la directiva ngStyle?",
+        "options": [
+          "Estilos estáticos",
+          "Aplicar estilos dinámicos",
+          "Crear nuevos estilos CSS",
+          "Cambiar la hoja de estilos"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular36",
+        "text": "¿Qué módulo se utiliza para peticiones HTTP?",
+        "options": [
+          "FormsModule",
+          "ReactiveFormsModule",
+          "HttpClientModule",
+          "ApiModule"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "angular37",
+        "text": "¿Qué es un guard en Angular?",
+        "options": [
+          "Un protector de rutas",
+          "Un interceptor de URLs",
+          "Un componente especial",
+          "Un módulo para sesiones"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "angular38",
+        "text": "¿Qué comando genera un guard?",
+        "options": [
+          "ng g guard",
+          "ng g g nombre",
+          "ng generate protection",
+          "ng new guard"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "angular39",
+        "text": "¿Qué archivo define los estilos globales del proyecto?",
+        "options": [
+          "styles.css",
+          "global.css",
+          "theme.css",
+          "main.css"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "angular40",
+        "text": "¿Qué característica hace que Angular sea un framework completo?",
+        "options": [
+          "Incluye router, formularios, http, RxJS y CLI integrados",
+          "Requiere menos código",
+          "Solo usa HTML",
+          "Funcionamiento offline obligatorio"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "name": "JavaScript",
+    "color": "#0A3D62",
+    "questions": [
+      {
+        "id": "q4",
+        "text": "¿Qué devuelve typeof [] en JavaScript?",
+        "options": [
+          "'array'",
+          "'object'",
+          "'list'",
+          "'undefined'"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "q5",
+        "text": "¿Cuál es el método para agregar un elemento al final de un array?",
+        "options": [
+          "add()",
+          "append()",
+          "push()",
+          "insert()"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "q6",
+        "text": "¿Qué retorna JSON.stringify(undefined)?",
+        "options": [
+          "'undefined'",
+          "undefined",
+          "null",
+          "error"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js1",
+        "text": "¿Qué tipo de lenguaje es JavaScript?",
+        "options": [
+          "Compilado",
+          "Interpretado",
+          "Ensamblado",
+          "De tipado estático"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js2",
+        "text": "¿Qué imprime console.log(typeof NaN)?",
+        "options": [
+          "'number'",
+          "'string'",
+          "'undefined'",
+          "'NaN'"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "js3",
+        "text": "¿Qué método convierte una cadena JSON a objeto?",
+        "options": [
+          "JSON.convert",
+          "JSON.parse",
+          "JSON.read",
+          "JSON.object"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js4",
+        "text": "¿Qué palabra clave declara una variable con alcance de función?",
+        "options": [
+          "let",
+          "var",
+          "const",
+          "define"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js5",
+        "text": "¿Cuál es el operador de igualdad estricta?",
+        "options": [
+          "==",
+          "!=",
+          "===",
+          "=>"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "js6",
+        "text": "¿Qué devuelve typeof null?",
+        "options": [
+          "'null'",
+          "'undefined'",
+          "'object'",
+          "'boolean'"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "js7",
+        "text": "¿Qué método convierte un array en una cadena?",
+        "options": [
+          "toString()",
+          "arrayToString()",
+          "stringify()",
+          "convert()"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "js8",
+        "text": "¿Cuál es el resultado de Boolean('')?",
+        "options": [
+          "true",
+          "false",
+          "undefined",
+          "null"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js9",
+        "text": "¿Qué método agrega un elemento al inicio de un array?",
+        "options": [
+          "shift()",
+          "push()",
+          "unshift()",
+          "prepend()"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "js10",
+        "text": "¿Qué es una función de flecha en JavaScript?",
+        "options": [
+          "Una función que retorna siempre un objeto",
+          "Una función con sintaxis más corta",
+          "Una función que solo funciona con números",
+          "Una función que no acepta parámetros"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js11",
+        "text": "¿Qué imprime console.log(1 + '2')?",
+        "options": [
+          "3",
+          "'3'",
+          "'12'",
+          "12"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "js12",
+        "text": "¿Cuál NO es un tipo de dato en JavaScript?",
+        "options": [
+          "symbol",
+          "boolean",
+          "float",
+          "bigint"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "js13",
+        "text": "¿Qué método elimina el último elemento de un array?",
+        "options": [
+          "remove()",
+          "pop()",
+          "shift()",
+          "delete()"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js14",
+        "text": "¿Qué palabra clave evita que se reasigne una variable?",
+        "options": [
+          "let",
+          "const",
+          "var",
+          "static"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js15",
+        "text": "¿Qué estructura permite recorrer elementos de un array?",
+        "options": [
+          "for",
+          "if",
+          "switch",
+          "case"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "js16",
+        "text": "¿Cuál es el operador de propagación?",
+        "options": [
+          "...",
+          "->",
+          "<-",
+          "==="
+        ],
+        "answer": 0
+      },
+      {
+        "id": "js17",
+        "text": "¿Qué método busca un elemento en un array y retorna su índice?",
+        "options": [
+          "indexOf()",
+          "find()",
+          "search()",
+          "includes()"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "js18",
+        "text": "¿Qué imprime console.log([] == false)?",
+        "options": [
+          "true",
+          "false",
+          "undefined",
+          "Error"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "js19",
+        "text": "¿Qué método filtra elementos en un array?",
+        "options": [
+          "map()",
+          "filter()",
+          "reduce()",
+          "split()"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js20",
+        "text": "¿Cuál es el resultado de typeof function(){}?",
+        "options": [
+          "'object'",
+          "'function'",
+          "'method'",
+          "'callable'"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js21",
+        "text": "¿Qué es el event loop?",
+        "options": [
+          "Un ciclo para dibujar elementos",
+          "Un sistema que gestiona eventos asíncronos",
+          "Una función recursiva",
+          "Una variable global"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js22",
+        "text": "¿Qué método ejecuta una función después de cierto tiempo?",
+        "options": [
+          "setInterval",
+          "setTimeout",
+          "delay()",
+          "timer()"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js23",
+        "text": "¿Qué imprime console.log([1,2] == '1,2')?",
+        "options": [
+          "true",
+          "false",
+          "undefined",
+          "Error"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "js24",
+        "text": "¿Qué método transforma cada elemento del array?",
+        "options": [
+          "map()",
+          "filter()",
+          "reduce()",
+          "apply()"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "js25",
+        "text": "¿Qué palabra clave se usa para manejar errores?",
+        "options": [
+          "catch",
+          "try",
+          "throw",
+          "Todas las anteriores"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "js26",
+        "text": "¿Qué operador se usa para default en destructuring?",
+        "options": [
+          "=",
+          "=",
+          "?",
+          "->"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "js27",
+        "text": "¿Qué imprime console.log('5' - 2)?",
+        "options": [
+          "3",
+          "'3'",
+          "'5-2'",
+          "Error"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "js28",
+        "text": "¿Qué método combina arrays?",
+        "options": [
+          "merge()",
+          "concat()",
+          "combine()",
+          "join()"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js29",
+        "text": "¿Qué imprime console.log([] + {})?",
+        "options": [
+          "'[object Object]'",
+          "'[]{}'",
+          "undefined",
+          "Error"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "js30",
+        "text": "¿Qué método ejecuta una función por cada elemento del array?",
+        "options": [
+          "doEach()",
+          "loop()",
+          "forEach()",
+          "every()"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "js31",
+        "text": "¿Qué hace el operador ??",
+        "options": [
+          "Retorna el primer valor verdadero",
+          "Retorna el primer valor definido",
+          "Compara valores",
+          "Evalúa expresiones"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js32",
+        "text": "¿Qué imprime console.log(false == 0)?",
+        "options": [
+          "true",
+          "false",
+          "undefined",
+          "Error"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "js33",
+        "text": "¿Qué palabra clave declara constantes?",
+        "options": [
+          "constant",
+          "static",
+          "final",
+          "const"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "js34",
+        "text": "¿Qué es NaN?",
+        "options": [
+          "Un tipo de dato",
+          "Un número inválido",
+          "Un objeto",
+          "Un operador"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js35",
+        "text": "¿Qué método reduce un array a un único valor?",
+        "options": [
+          "reduce()",
+          "min()",
+          "map()",
+          "combine()"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "js36",
+        "text": "¿Qué hace setInterval()?",
+        "options": [
+          "Ejecuta algo una vez",
+          "Ejecuta algo repetidamente",
+          "Detiene la ejecución",
+          "Crea un hilo nuevo"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js37",
+        "text": "¿Cuál NO es un objeto global del navegador?",
+        "options": [
+          "window",
+          "document",
+          "console",
+          "server"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "js38",
+        "text": "¿Qué operador evita errores si una propiedad no existe?",
+        "options": [
+          "??",
+          "?.",
+          "==",
+          "->"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "js39",
+        "text": "¿Qué palabra clave se usa para crear una clase?",
+        "options": [
+          "class",
+          "object",
+          "type",
+          "entity"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "js40",
+        "text": "¿Qué concepto permite recordar el scope donde se creó una función?",
+        "options": [
+          "Hoisting",
+          "Closure",
+          "Callback",
+          "Binding"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "name": "HTML/CSS",
+    "color": "#0D1B2A",
+    "questions": [
+      {
+        "id": "q7",
+        "text": "¿Cuál es la etiqueta para un párrafo en HTML?",
+        "options": [
+          "<div>",
+          "<p>",
+          "<span>",
+          "<para>"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "q8",
+        "text": "¿Cuál es la propiedad CSS para cambiar el color del texto?",
+        "options": [
+          "text-color",
+          "color",
+          "font-color",
+          "txt-color"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "q9",
+        "text": "¿Cuál es la propiedad CSS para cambiar el tamaño de la fuente?",
+        "options": [
+          "text-size",
+          "font-size",
+          "size",
+          "font"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html1",
+        "text": "¿Cuál es la etiqueta para un enlace en HTML?",
+        "options": [
+          "<link>",
+          "<a>",
+          "<href>",
+          "<url>"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html2",
+        "text": "¿Qué atributo se usa dentro de <img> para indicar la fuente de la imagen?",
+        "options": [
+          "src",
+          "href",
+          "source",
+          "data-src"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html3",
+        "text": "¿Qué meta etiqueta es importante para el diseño responsive?",
+        "options": [
+          "<meta name=\"viewport\">",
+          "<meta charset=\"utf-8\">",
+          "<meta http-equiv>",
+          "<meta name=\"robots\">"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html4",
+        "text": "¿Cuál es la propiedad CSS para cambiar la tipografía de un elemento?",
+        "options": [
+          "font-family",
+          "font-style",
+          "text-font",
+          "typeface"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html5",
+        "text": "En el modelo caja (box model), ¿qué propiedad define el espacio interior?",
+        "options": [
+          "margin",
+          "padding",
+          "border",
+          "gap"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html6",
+        "text": "¿Qué selector CSS selecciona todos los elementos <p> dentro de un <div>?",
+        "options": [
+          "div > p",
+          "div p",
+          "p div",
+          "div + p"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html7",
+        "text": "¿Cuál es la diferencia entre display: none y visibility: hidden?",
+        "options": [
+          "Ninguna",
+          "display: none quita el elemento del flujo, visibility: hidden lo oculta pero mantiene espacio",
+          "visibility: hidden quita del flujo, display: none lo oculta pero mantiene espacio",
+          "display: none solo funciona en bloque"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html8",
+        "text": "¿Qué unidad CSS es relativa al tamaño de la fuente raíz (root)?",
+        "options": [
+          "em",
+          "px",
+          "rem",
+          "vh"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "html9",
+        "text": "¿Qué etiqueta se usa para crear una lista ordenada?",
+        "options": [
+          "<ul>",
+          "<ol>",
+          "<li>",
+          "<list>"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html10",
+        "text": "¿Qué propiedad CSS establece la posición de un elemento como relativa al viewport?",
+        "options": [
+          "position: fixed",
+          "position: absolute",
+          "position: relative",
+          "position: sticky"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html11",
+        "text": "¿Qué pseudo-clase se usa para aplicar estilos cuando el usuario pasa el cursor sobre un elemento?",
+        "options": [
+          ":focus",
+          ":active",
+          ":hover",
+          ":visited"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "html12",
+        "text": "¿Cuál etiqueta HTML se usa para incluir una hoja de estilos externa?",
+        "options": [
+          "<style href=\"styles.css\">",
+          "<link rel=\"stylesheet\" href=\"styles.css\">",
+          "<css src=\"styles.css\">",
+          "<script src=\"styles.css\">"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html13",
+        "text": "¿Qué propiedad CSS controla la transparencia de un elemento?",
+        "options": [
+          "opacity",
+          "transparent",
+          "visibility",
+          "filter"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html14",
+        "text": "¿Cuál es la semántica correcta para un encabezado principal de página?",
+        "options": [
+          "<div class=\"header\">",
+          "<h1>",
+          "<header>",
+          "<title>"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html15",
+        "text": "¿Qué propiedad CSS controla el comportamiento de las líneas dentro de un bloque (ej. cortar texto)?",
+        "options": [
+          "text-overflow",
+          "word-wrap",
+          "line-break",
+          "overflow-wrap"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html16",
+        "text": "¿Cuál es la función principal de las etiquetas <section>, <article> y <aside>?",
+        "options": [
+          "Aplicar estilos por defecto",
+          "Mejorar la semántica y estructura del documento",
+          "Hacer que el contenido sea interactivo",
+          "Reemplazar <div> siempre"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html17",
+        "text": "¿Qué propiedad CSS se usa para crear un contenedor flexible (Flexbox)?",
+        "options": [
+          "display: grid",
+          "display: block",
+          "display: flex",
+          "flex-direction"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "html18",
+        "text": "¿Qué propiedad define la anchura máxima de un elemento?",
+        "options": [
+          "width",
+          "max-width",
+          "min-width",
+          "box-width"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html19",
+        "text": "¿Cuál es la regla CSS para aplicar variables globales?",
+        "options": [
+          ":root { --color: blue; }",
+          "body { $color: blue; }",
+          ".variables { --color: blue; }",
+          "html { var(--color: blue); }"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html20",
+        "text": "¿Qué atributo de formulario obliga a completar un campo antes de enviar?",
+        "options": [
+          "required",
+          "validate",
+          "mandatory",
+          "must"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html21",
+        "text": "¿Qué elemento se usa para agrupar controles de formulario y su etiqueta?",
+        "options": [
+          "<group>",
+          "<fieldset>",
+          "<div>",
+          "<formgroup>"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html22",
+        "text": "¿Cuál es la forma correcta de incluir un ícono favicon?",
+        "options": [
+          "<link rel=\"icon\" href=\"favicon.ico\">",
+          "<meta favicon=\"favicon.ico\">",
+          "<icon src=\"favicon.ico\">",
+          "<img rel=\"icon\" src=\"favicon.ico\">"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html23",
+        "text": "¿Qué propiedad CSS controla el espacio entre columnas en Grid o Flex?",
+        "options": [
+          "gap",
+          "spacing",
+          "gutter",
+          "column-gap"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html24",
+        "text": "¿Qué atributo HTML del elemento <a> abre el enlace en una nueva pestaña?",
+        "options": [
+          "target=\"_blank\"",
+          "rel=\"noopener\"",
+          "open=\"new\"",
+          "newtab"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html25",
+        "text": "¿Cuál es la propiedad para cambiar el color de fondo de un elemento?",
+        "options": [
+          "background-color",
+          "bg-color",
+          "color-bg",
+          "background-style"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html26",
+        "text": "¿Qué etiqueta permite anclar contenido para navegación interna (fragment identifiers)?",
+        "options": [
+          "<anchor>",
+          "<a id=\"seccion\">",
+          "<link name=\"seccion\">",
+          "<fragment>"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html27",
+        "text": "¿Cuál propiedad controla si el contenido desborda el contenedor?",
+        "options": [
+          "overflow",
+          "wrap",
+          "clip",
+          "flow"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html28",
+        "text": "¿Qué valor de display hace que un elemento se comporte como línea en el flujo?",
+        "options": [
+          "inline",
+          "block",
+          "flex",
+          "grid"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html29",
+        "text": "¿Qué propiedad CSS se usa para crear bordes redondeados?",
+        "options": [
+          "border-radius",
+          "round-border",
+          "radius",
+          "border-curve"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html30",
+        "text": "¿Qué elemento HTML se recomienda para marcar el pie de página de una página?",
+        "options": [
+          "<footer>",
+          "<bottom>",
+          "<div class=\"footer\">",
+          "<section>"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html31",
+        "text": "¿Qué propiedad controla el orden visual de elementos flexibles?",
+        "options": [
+          "z-index",
+          "flex-order",
+          "order",
+          "position-order"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "html32",
+        "text": "¿Qué etiqueta moderna se usa para incrustar audio en HTML?",
+        "options": [
+          "<sound>",
+          "<audio>",
+          "<media>",
+          "<mp3>"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html33",
+        "text": "¿Qué valor de position permite que un elemento 'pegajoso' quede fijo al hacer scroll?",
+        "options": [
+          "position: fixed",
+          "position: relative",
+          "position: sticky",
+          "position: absolute"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "html34",
+        "text": "¿Cuál propiedad controla la fuente usada por el navegador cuando no encuentra la especificada?",
+        "options": [
+          "font-fallback",
+          "font-family (lista separada por comas)",
+          "font-default",
+          "fallback-font"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html35",
+        "text": "¿Cuál es la forma correcta de especificar varias hojas de estilo condicionales para impresión?",
+        "options": [
+          "<link rel=\"stylesheet\" href=\"print.css\" media=\"print\">",
+          "<link rel=\"stylesheet\" href=\"print.css\" print>",
+          "<style media=\"print\" src=\"print.css\">",
+          "<link print=\"true\" href=\"print.css\">"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html36",
+        "text": "¿Qué propiedad CSS permite transformar un elemento (rotarlo, escalarlo)?",
+        "options": [
+          "transform",
+          "transition",
+          "animation",
+          "modify"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "html37",
+        "text": "¿Qué pseudo-elemento se usa para insertar contenido antes de un elemento?",
+        "options": [
+          "':before'",
+          "'::before'",
+          "':first'",
+          "'::first'"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html38",
+        "text": "¿Qué atributo HTML ayuda a mejorar la accesibilidad describiendo una imagen cuando es informativa?",
+        "options": [
+          "title",
+          "caption",
+          "alt",
+          "desc"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "html39",
+        "text": "¿Qué propiedad CSS controla la transición suave entre estados?",
+        "options": [
+          "animation",
+          "transition",
+          "transform",
+          "motion"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "html40",
+        "text": "¿Cuál atributo de <img> permite servir diferentes resoluciones (responsive images)?",
+        "options": [
+          "srcset",
+          "responsive",
+          "sizes",
+          "data-src"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "name": "Algoritmos",
+    "color": "#0A3D62",
+    "questions": [
+      {
+        "id": "q10",
+        "text": "Complejidad de búsqueda binaria (peor caso):",
+        "options": [
+          "O(n)",
+          "O(log n)",
+          "O(1)",
+          "O(n²)"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "q11",
+        "text": "¿Cuál es la complejidad del ordenamiento por burbuja?",
+        "options": [
+          "O(n)",
+          "O(log n)",
+          "O(n²)",
+          "O(n log n)"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "q12",
+        "text": "¿Qué es una pila (stack)?",
+        "options": [
+          "FIFO (First In First Out)",
+          "LIFO (Last In First Out)",
+          "Una estructura de árbol",
+          "Un tipo de dato primitivo"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "name": "React",
+    "color": "#0D1B2A",
+    "questions": [
+      {
+        "id": "q13",
+        "text": "¿Qué es una 'hook' en React?",
+        "options": [
+          "Un patrón de componente",
+          "Una función que permite usar estado",
+          "Un método de ciclo de vida",
+          "Una librería externa"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "q14",
+        "text": "¿Cuál es el hook para manejar efectos secundarios?",
+        "options": [
+          "useEffect",
+          "useState",
+          "useContext",
+          "useReducer"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "q15",
+        "text": "¿Para qué sirve el hook useState?",
+        "options": [
+          "Manejar efectos secundarios",
+          "Manejar estado en componentes funcionales",
+          "Acceder al contexto",
+          "Manejo de reducers"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "name": "Bases de Datos",
+    "color": "#0A3D62",
+    "questions": [
+      {
+        "id": "q16",
+        "text": "¿Qué es una PRIMARY KEY en bases de datos?",
+        "options": [
+          "Una columna importante",
+          "Un identificador único",
+          "Una clave de acceso",
+          "Una contraseña"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "q17",
+        "text": "¿Cuál es el lenguaje estándar para BD relacionales?",
+        "options": [
+          "Python",
+          "SQL",
+          "JavaScript",
+          "Java"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "q18",
+        "text": "¿Qué es una relación 1:N en bases de datos?",
+        "options": [
+          "Un registro a muchos registros",
+          "Muchos registros a un registro",
+          "Una tabla a ninguna tabla",
+          "Muchos registros a muchos registros"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "db1",
+        "text": "¿Qué es una base de datos?",
+        "options": [
+          "Un archivo de texto simple",
+          "Un conjunto organizado de datos",
+          "Un servidor web",
+          "Un programa de diseño"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "db2",
+        "text": "¿Qué significa SQL?",
+        "options": [
+          "Structured Query Language",
+          "Strong Question List",
+          "System Query Logic",
+          "Structured Quick Language"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "db3",
+        "text": "¿Cuál es un comando SQL para obtener datos?",
+        "options": [
+          "GET",
+          "SELECT",
+          "FETCH",
+          "SHOW"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "db4",
+        "text": "¿Qué tipo de base de datos es MySQL?",
+        "options": [
+          "NoSQL",
+          "Orientada a documentos",
+          "Relacional",
+          "Clave-valor"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "db5",
+        "text": "¿Qué comando se usa para insertar datos?",
+        "options": [
+          "INSERT INTO",
+          "ADD DATA",
+          "PUT INTO",
+          "SAVE INTO"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "db6",
+        "text": "¿Qué comando se usa para eliminar una tabla?",
+        "options": [
+          "DELETE TABLE",
+          "DROP TABLE",
+          "REMOVE TABLE",
+          "ERASE TABLE"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "db7",
+        "text": "¿Qué es una clave primaria?",
+        "options": [
+          "Una columna que acepta valores repetidos",
+          "Una columna que identifica registros de forma única",
+          "Un índice de texto",
+          "Una tabla secundaria"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "db8",
+        "text": "¿Qué comando actualiza datos en SQL?",
+        "options": [
+          "SET",
+          "EDIT",
+          "UPDATE",
+          "CHANGE"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "db9",
+        "text": "¿Qué es una clave foránea?",
+        "options": [
+          "Una clave que crea índices",
+          "Una columna que referencia otra tabla",
+          "Una columna generada automáticamente",
+          "Un tipo de dato"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "db10",
+        "text": "¿Cuál es un sistema de bases de datos NoSQL?",
+        "options": [
+          "PostgreSQL",
+          "MongoDB",
+          "MySQL",
+          "MariaDB"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "db11",
+        "text": "¿Qué significa CRUD?",
+        "options": [
+          "Create, Read, Update, Delete",
+          "Clean, Run, Update, Deploy",
+          "Control, Run, Upload, Download",
+          "Create, Remove, Upload, Delete"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "db12",
+        "text": "¿Qué comando elimina registros?",
+        "options": [
+          "DELETE FROM",
+          "REMOVE",
+          "ERASE",
+          "DROP ROW"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "db13",
+        "text": "¿Qué es una tabla en una base de datos relacional?",
+        "options": [
+          "Una colección de archivos",
+          "Un conjunto de filas y columnas",
+          "Un programa ejecutable",
+          "Una vista temporal"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "db14",
+        "text": "¿Cuál no es un tipo de dato en SQL?",
+        "options": [
+          "INT",
+          "VARCHAR",
+          "BOOLEAN",
+          "STRING"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "name": "Node.js",
+    "color": "#0D1B2A",
+    "questions": [
+  {
+    "id": "node1",
+    "text": "¿Qué es Node.js?",
+    "options": [
+      "Un framework de JavaScript",
+      "Un entorno de ejecución de JavaScript del lado del servidor",
+      "Una librería para frontend",
+      "Un motor de base de datos"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "node2",
+    "text": "¿En qué motor se basa Node.js?",
+    "options": [
+      "SpiderMonkey",
+      "Java Virtual Machine",
+      "V8 de Google",
+      "WebKit"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node3",
+    "text": "¿Qué comando inicia un archivo en Node.js?",
+    "options": [
+      "npm start archivo.js",
+      "node archivo.js",
+      "run archivo.js",
+      "start archivo.js"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "node4",
+    "text": "¿Qué es NPM?",
+    "options": [
+      "Un servidor web",
+      "Un gestor de paquetes",
+      "Un framework",
+      "Un lenguaje"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "node5",
+    "text": "¿En qué formato se describe la configuración de un proyecto Node?",
+    "options": [
+      "node.json",
+      "config.json",
+      "package.json",
+      "project.json"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node6",
+    "text": "¿Cuál es el comando para instalar dependencias listadas en package.json?",
+    "options": [
+      "npm run",
+      "npm install",
+      "npm execute",
+      "npm add"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "node7",
+    "text": "¿Qué palabra clave permite exportar módulos en Node.js?",
+    "options": [
+      "exports",
+      "provide",
+      "require",
+      "module"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "node8",
+    "text": "¿Qué función se usa para importar módulos en CommonJS?",
+    "options": [
+      "import()",
+      "load()",
+      "require()",
+      "use()"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node9",
+    "text": "¿Cuál no es un módulo nativo de Node?",
+    "options": [
+      "fs",
+      "http",
+      "path",
+      "axios"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "node10",
+    "text": "¿Qué módulo se usa para manejar archivos?",
+    "options": [
+      "http",
+      "os",
+      "fs",
+      "stream"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node11",
+    "text": "¿Qué módulo permite crear servidores HTTP?",
+    "options": [
+      "net",
+      "http",
+      "fs",
+      "url"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "node12",
+    "text": "¿Qué comando iniciaría un proyecto Node?",
+    "options": [
+      "npm init",
+      "node init",
+      "npm start",
+      "node start"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "node13",
+    "text": "¿Qué método de fs permite leer archivos de forma asíncrona?",
+    "options": [
+      "fs.read()",
+      "fs.readFile()",
+      "fs.get()",
+      "fs.load()"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "node14",
+    "text": "¿Qué tipo de arquitectura utiliza Node.js?",
+    "options": [
+      "Bloqueante",
+      "Multihilo pesado",
+      "Event-loop y no bloqueante",
+      "Basada en procesos"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node15",
+    "text": "¿Qué es Express?",
+    "options": [
+      "Un framework frontend",
+      "Un servidor de bases de datos",
+      "Un framework minimalista para crear APIs",
+      "Un motor de plantillas"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node16",
+    "text": "¿Qué comando instala Express?",
+    "options": [
+      "npm install express",
+      "npm add express.js",
+      "node install express",
+      "express install"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "node17",
+    "text": "¿Qué método de Express crea una ruta GET?",
+    "options": [
+      "app.fetch()",
+      "app.route()",
+      "app.get()",
+      "app.request()"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node18",
+    "text": "¿Qué objeto contiene parámetros de la petición HTTP?",
+    "options": [
+      "res",
+      "http",
+      "params",
+      "req"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "node19",
+    "text": "¿Qué objeto se usa para enviar respuestas en Express?",
+    "options": [
+      "server",
+      "response",
+      "res",
+      "req"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node20",
+    "text": "¿Qué método envía un JSON en Express?",
+    "options": [
+      "res.text()",
+      "res.sendJSON()",
+      "res.send()",
+      "res.json()"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "node21",
+    "text": "¿Qué comando instala un paquete de manera global?",
+    "options": [
+      "npm install paquete",
+      "npm install -g paquete",
+      "npm add paquete",
+      "npm global paquete"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "node22",
+    "text": "¿Qué significa middleware en Express?",
+    "options": [
+      "Una base de datos",
+      "Una función que procesa la petición antes de la ruta final",
+      "Un framework",
+      "Un módulo de archivos"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "node23",
+    "text": "¿Qué método permite recibir JSON en Express?",
+    "options": [
+      "express.file()",
+      "express.decode()",
+      "express.json()",
+      "express.parser()"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node24",
+    "text": "¿Qué es una Promesa en Node.js?",
+    "options": [
+      "Un archivo del sistema",
+      "Un tipo de servidor",
+      "Un valor futuro de una operación asíncrona",
+      "Una API interna"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node25",
+    "text": "¿Qué palabra clave espera el resultado de una promesa?",
+    "options": [
+      "await",
+      "wait",
+      "resolve",
+      "async"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "node26",
+    "text": "¿Qué palabra clave permite crear funciones asíncronas?",
+    "options": [
+      "sync",
+      "await",
+      "async",
+      "future"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node27",
+    "text": "¿Qué módulo obtiene información del sistema operativo?",
+    "options": [
+      "os",
+      "sys",
+      "system",
+      "hardware"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "node28",
+    "text": "¿Qué es un stream en Node?",
+    "options": [
+      "Un servidor web",
+      "Un tipo de ruta",
+      "Un flujo de datos continuo",
+      "Un archivo temporal"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node29",
+    "text": "¿Qué método de fs permite escribir archivos?",
+    "options": [
+      "fs.writeFile()",
+      "fs.newFile()",
+      "fs.make()",
+      "fs.save()"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "node30",
+    "text": "¿Qué significa 'non-blocking'?",
+    "options": [
+      "Que usa varios procesos",
+      "Que no detiene la ejecución mientras espera",
+      "Que bloquea la CPU",
+      "Que espera sincronamente"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "node31",
+    "text": "¿Qué es el event loop?",
+    "options": [
+      "Un archivo de configuración",
+      "El ciclo que gestiona operaciones asíncronas",
+      "Un módulo HTTP",
+      "Un servidor"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "node32",
+    "text": "¿Qué extensión se usa en módulos ES en Node?",
+    "options": [
+      ".cjs",
+      ".mjs",
+      ".mod",
+      ".esm"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "node33",
+    "text": "¿Qué método se usa para iniciar un servidor Express?",
+    "options": [
+      "app.run()",
+      "app.start()",
+      "app.init()",
+      "app.listen()"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "node34",
+    "text": "¿Qué permite dotenv en Node?",
+    "options": [
+      "Crear servidores",
+      "Manejar archivos",
+      "Usar variables de entorno",
+      "Optimizar memoria"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node35",
+    "text": "¿Qué comando desinstala un paquete?",
+    "options": [
+      "npm delete paquete",
+      "npm uninstall paquete",
+      "npm remove -g paquete",
+      "npm purge paquete"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "node36",
+    "text": "¿Qué método en Express maneja errores?",
+    "options": [
+      "Un middleware con 3 parámetros",
+      "Una función especial llamada handleError",
+      "Un middleware con 4 parámetros",
+      "res.error()"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node37",
+    "text": "¿Qué protocolo usa Express por defecto?",
+    "options": [
+      "HTTPS",
+      "WS",
+      "HTTP",
+      "FTP"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node38",
+    "text": "¿Qué módulo permite crear servidores TCP?",
+    "options": [
+      "net",
+      "socket",
+      "http",
+      "stream"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "node39",
+    "text": "¿Qué permite cors en Node?",
+    "options": [
+      "Crear logs",
+      "Enviar archivos",
+      "Permitir solicitudes desde otros dominios",
+      "Optimizar memoria"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "node40",
+    "text": "¿Qué es una API REST?",
+    "options": [
+      "Un tipo de base de datos",
+      "Un sistema de rutas de frontend",
+      "Una arquitectura para crear servicios web",
+      "Un módulo interno de Node"
+    ],
+    "answer": 2
+  }
+]
+  },
+  {
+    "name": "TypeScript",
+    "color": "#0A3D62",
+    "questions": [
+  {
+    "id": "ts1",
+    "text": "¿Qué es TypeScript?",
+    "options": ["Un framework", "Un lenguaje tipado que se basa en JavaScript", "Una librería de CSS", "Un motor de base de datos"],
+    "answer": 1
+  },
+  {
+    "id": "ts2",
+    "text": "¿Qué extensión tienen los archivos de TypeScript?",
+    "options": [".js", ".ts", ".tsx", ".tjs"],
+    "answer": 1
+  },
+  {
+    "id": "ts3",
+    "text": "¿Qué comando compila TypeScript a JavaScript?",
+    "options": ["ts-run", "ts-node", "tsc", "npm start"],
+    "answer": 2
+  },
+  {
+    "id": "ts4",
+    "text": "¿Qué permite TypeScript respecto a JavaScript?",
+    "options": ["Tipado estático", "Más velocidad de ejecución", "Soporte nativo de HTML", "Compatibilidad con PHP"],
+    "answer": 0
+  },
+  {
+    "id": "ts5",
+    "text": "¿Qué palabra clave define una interfaz?",
+    "options": ["interface", "struct", "schema", "type"],
+    "answer": 0
+  },
+  {
+    "id": "ts6",
+    "text": "¿Qué palabra clave permite definir un tipo personalizado?",
+    "options": ["define", "type", "alias", "struct"],
+    "answer": 1
+  },
+  {
+    "id": "ts7",
+    "text": "¿Qué indica el signo '?' en una propiedad?",
+    "options": ["Propiedad opcional", "Propiedad privada", "Propiedad fija", "Propiedad duplicada"],
+    "answer": 0
+  },
+  {
+    "id": "ts8",
+    "text": "¿Qué tipo representa valores que nunca ocurren?",
+    "options": ["void", "never", "undefined", "null"],
+    "answer": 1
+  },
+  {
+    "id": "ts9",
+    "text": "¿Qué es 'any' en TypeScript?",
+    "options": ["Un tipo que rechaza todo", "Un tipo para valores desconocidos", "Un tipo numérico", "Un objeto fijo"],
+    "answer": 1
+  },
+  {
+    "id": "ts10",
+    "text": "¿Qué hace el modificador 'readonly'?",
+    "options": ["Solo lectura", "Variable global", "Privado", "Que no se copie"],
+    "answer": 0
+  },
+  {
+    "id": "ts11",
+    "text": "¿Cuál es el tipo para valores verdaderos o falsos?",
+    "options": ["bool", "truefalse", "boolean", "binary"],
+    "answer": 2
+  },
+  {
+    "id": "ts12",
+    "text": "¿Qué tipo representa números?",
+    "options": ["int", "number", "numeric", "float"],
+    "answer": 1
+  },
+  {
+    "id": "ts13",
+    "text": "¿Cómo se define un arreglo de números?",
+    "options": ["number[]", "int()", "array<number>", "{number}"],
+    "answer": 0
+  },
+  {
+    "id": "ts14",
+    "text": "¿Qué operador verifica tipos?",
+    "options": ["typeof", "instance", "typeis", "::type"],
+    "answer": 0
+  },
+  {
+    "id": "ts15",
+    "text": "¿Qué palabra clave define una clase?",
+    "options": ["object", "class", "struct", "model"],
+    "answer": 1
+  },
+  {
+    "id": "ts16",
+    "text": "¿Qué modificador hace una propiedad privada?",
+    "options": ["private", "hidden", "locked", "secret"],
+    "answer": 0
+  },
+  {
+    "id": "ts17",
+    "text": "¿Qué es el 'Union Type'?",
+    "options": ["Un tipo que combina varios", "Un tipo fijo", "Un método", "Una clase"],
+    "answer": 0
+  },
+  {
+    "id": "ts18",
+    "text": "¿Qué operador separa tipos en una unión?",
+    "options": ["&", "/", "|", "+"],
+    "answer": 2
+  },
+  {
+    "id": "ts19",
+    "text": "¿Qué hace el tipo 'unknown'?",
+    "options": ["Permite cualquier tipo pero requiere comprobación", "Es igual a any", "Solo acepta números", "Hace el código más rápido"],
+    "answer": 0
+  },
+  {
+    "id": "ts20",
+    "text": "¿Qué es un 'Enum'?",
+    "options": ["Un listado de valores constantes", "Un tipo de clase", "Una función", "Un alias de interfaz"],
+    "answer": 0
+  },
+  {
+    "id": "ts21",
+    "text": "¿Qué archivo controla la configuración de TypeScript?",
+    "options": ["tsconfig.json", "package.json", "ts-settings.json", "config.ts"],
+    "answer": 0
+  },
+  {
+    "id": "ts22",
+    "text": "¿Qué flag activa el modo estricto?",
+    "options": ["strict:true", "checkAll:true", "debug:true", "safeMode:true"],
+    "answer": 0
+  },
+  {
+    "id": "ts23",
+    "text": "¿Qué tipo representa ausencia de valor en funciones?",
+    "options": ["void", "nil", "none", "null"],
+    "answer": 0
+  },
+  {
+    "id": "ts24",
+    "text": "¿Qué forma correcta define una tupla?",
+    "options": ["[string, number]", "tuple(string,number)", "{string:number}", "(string:number)"],
+    "answer": 0
+  },
+  {
+    "id": "ts25",
+    "text": "¿Qué es el 'narrowing'?",
+    "options": ["Reducir el tipo según condiciones", "Comprimir archivos", "Reducir memoria", "Optimizar funciones"],
+    "answer": 0
+  },
+  {
+    "id": "ts26",
+    "text": "¿Qué palabra clave implementa una interfaz en una clase?",
+    "options": ["use", "implements", "interface", "with"],
+    "answer": 1
+  },
+  {
+    "id": "ts27",
+    "text": "¿Qué tipo representa valores nulos?",
+    "options": ["nothing", "null", "void", "none"],
+    "answer": 1
+  },
+  {
+    "id": "ts28",
+    "text": "¿Qué tipo representa 'sin definir'?",
+    "options": ["undefined", "empty", "none", "void"],
+    "answer": 0
+  },
+  {
+    "id": "ts29",
+    "text": "¿Qué significa 'extends' en genéricos?",
+    "options": ["Restringe tipos", "Crea herencia", "Borra tipos", "Concatena tipos"],
+    "answer": 0
+  },
+  {
+    "id": "ts30",
+    "text": "¿Qué es un genérico?",
+    "options": ["Un tipo reutilizable", "Un tipo de dato fijo", "Una interfaz privada", "Un módulo"],
+    "answer": 0
+  },
+  {
+    "id": "ts31",
+    "text": "¿Cómo se declara un genérico?",
+    "options": ["<T>", "(T)", "{T}", "[T]"],
+    "answer": 0
+  },
+  {
+    "id": "ts32",
+    "text": "¿Qué tipo evita usar 'any'?",
+    "options": ["unknown", "none", "void", "empty"],
+    "answer": 0
+  },
+  {
+    "id": "ts33",
+    "text": "¿Qué hace 'as' en TypeScript?",
+    "options": ["Casting de tipos", "Declara interfaces", "Crea clases", "Importa módulos"],
+    "answer": 0
+  },
+  {
+    "id": "ts34",
+    "text": "¿Qué formato de módulos usa TypeScript por defecto?",
+    "options": ["ES Modules", "AMD", "CommonJS", "UMD"],
+    "answer": 0
+  },
+  {
+    "id": "ts35",
+    "text": "¿Qué significa 'public' en una clase?",
+    "options": ["Acceso libre", "Propiedad privada", "Solo lectura", "Acceso restringido"],
+    "answer": 0
+  },
+  {
+    "id": "ts36",
+    "text": "¿Qué hace 'protected'?",
+    "options": ["Acceso en clase y subclases", "Solo en la clase", "Acceso global", "Acceso privado"],
+    "answer": 0
+  },
+  {
+    "id": "ts37",
+    "text": "¿Cómo se define una función con tipo de retorno number?",
+    "options": ["function x(): number{}", "function x(number){}", "fn x -> number{}", "let x:number()=>{}"],
+    "answer": 0
+  },
+  {
+    "id": "ts38",
+    "text": "¿Qué palabra clave permite exportar elementos?",
+    "options": ["export", "share", "expose", "public"],
+    "answer": 0
+  },
+  {
+    "id": "ts39",
+    "text": "¿Qué hace 'import'?",
+    "options": ["Trae módulos", "Crea clases", "Declara variables", "Compila"],
+    "answer": 0
+  },
+  {
+    "id": "ts40",
+    "text": "¿Qué tipo se utiliza para texto?",
+    "options": ["text", "string", "char", "letters"],
+    "answer": 1
+  }
+]
+
+  }
+]
