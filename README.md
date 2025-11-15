@@ -1,11 +1,12 @@
-##🎡DevRoulette
+## 🎡 DevRoulette
 
 DevRoulette is an interactive, neon-styled trivia game for developers.
 Spin the roulette, get a random tech category, answer under pressure, and try to win before your lives run out!
 
-✨ Overview
+## ✨ Overview
 
-DevRoulette combines gameplay with learning, offering short, intense rounds based on programming-related categories like:
+DevRoulette blends fun gameplay with fast learning.
+Each round challenges you with tech-related questions from categories like:
 
 - Angular
 
@@ -23,58 +24,57 @@ DevRoulette combines gameplay with learning, offering short, intense rounds base
 
 - Databases
 
-Each spin gives a new challenge — answer correctly, earn points, and try to reach victory before losing all your hearts.
+Every spin gives you a new challenge — answer correctly, earn points, and reach 5 points before your 3 lives run out.
 
-🎨 Features
 
-🎡 Interactive Neon Roulette
+- 🎨 Features
 
-⏱️ Time-limited Questions (15s)
+- 🎡 Interactive Neon Roulette
 
-❤️ 3-Life System
+- ⏱️ 15-Second Timed Questions
 
-⭐ Score Goal (5 points)
+- ❤️ 3-Life System
 
-📱 Responsive Layout
+- ⭐ Score Goal: 5 Points
 
-🎨 Dark Futuristic UI with Neon Glows
+- 📱 Fully Responsive Layout
 
-🧩 Multiple Tech Categories
+- 🌌 Dark Futuristic UI with Neon Effects
 
-🛠️ Tech Stack
+- 🧩 Multiple Tech Categories
 
-HTML5 for structure
+- 🛠️ Tech Stack
 
-CSS3 for neon styling, animations & layout
+HTML5 — structure
 
-Vanilla JavaScript (ES6+) for game logic
+CSS3 — neon styling, animations & responsive layout
 
-No frameworks — intentionally lightweight and accessible.
+Vanilla JavaScript (ES6+) — game logic
+
+No frameworks, intentionally lightweight
 
 📁 Project Structure
+``` bash
 DevRoulette/
 ├── assets/
-│   ├── png-diagram.png        # Diagram used for project planning
-│   └── icons/                 # (Optional) icons for UI
-│
-├── index.html                 # Main HTML file
-├── styles.css                 # Main stylesheet
-├── script.js                  # Game logic and animations
-│
-├── README.md                   # Project documentation
-└── GEMINI.md                    # context file for Gemini AI         
-
-
+│   ├── png-diagram.png      # Project planning diagram
+│   └── icons/               # Optional UI icons
+├── index.html               # Main HTML file
+├── styles.css               # Main stylesheet
+├── script.js                # Game logic and animations
+├── README.md                # Project documentation
+└── GEMINI.md                # Context file for Gemini AI
+```
 🧭 Roadmap (Future Ideas)
 
-Add more categories and subtopics
+- ➕ Add more categories & subtopics
 
-Question difficulty levels
+- 🧠 Difficulty levels
 
-Sound effects and transitions
+- 🔊 Sound effects & transitions
 
-Leaderboard system
+- 🏆 Leaderboard system
 
-Admin panel for adding questions
+- 🛠️ Admin panel for question management
 
-Backend integration (Node.js + MongoDB or SQL)
+- 🌐 Backend integration (Node.js + MongoDB / SQL)
