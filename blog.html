@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Blog Angular - DevRoulette</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='80'>🎡</text></svg>" />
+  <link rel="stylesheet" href="css/blog.css" />
+</head>
+<body>
+  
+   <div id="loader">
+  <div class="spinner">
+    <div class="spinner1"></div>
+  </div>
+</div>
+   <!-- HEADER MODULAR -->
+  <header class="main-header">
+    <!-- Logo -->
+    <div class="header-left">
+      <div class="logo-container">
+        <span class="logo-icon">🎡</span>
+        <div class="logo-text">
+          <h1 class="logo-title">DevRoulette</h1>
+          <p class="logo-subtitle">La Ruleta De Los Desarrolladores</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Nav Centro -->
+    <nav class="header-nav">
+      <a href="blog.html" class="nav-link" data-page="blog">
+        <span class="nav-icon">📚</span>
+        <span class="nav-text">Blog</span>
+      </a>
+      <a href="index.html" class="nav-link" data-page="quiz">
+        <span class="nav-icon">🎡</span>
+        <span class="nav-text">DevRoulette</span>
+      </a>
+    </nav>
+
+    <!-- Acciones Derecha -->
+    <div class="header-right">
+      <button class="btn-menu" id="menuBtn" title="Menú">
+        <span class="menu-icon">☰</span>
+      </button>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="blog.html" class="mobile-nav-link" data-page="blog">
+        <span>📚 Inicio</span>
+      </a>
+      <a href="index.html" class="mobile-nav-link" data-page="quiz">
+        <span>🎯 DevRoulette</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <div class="blog-content">
+    
+    <!-- LEFT SIDEBAR - NAVIGATION -->
+    <nav class="blog-nav">
+      <h3>📖 Secciones</h3>
+      
+      <div class="nav-section">
+        <button class="nav-btn active" data-section="intro">¿Qué es Angular?</button>
+        <button class="nav-btn" data-section="historia">Historia</button>
+        <button class="nav-btn" data-section="ventajas">Ventajas</button>
+        <button class="nav-btn" data-section="desventajas">Desventajas</button>
+        <button class="nav-btn" data-section="caracteristicas">Características</button>
+        <button class="nav-btn" data-section="comparacion">Angular vs React vs Vue</button>
+      </div>
+    </nav>
+
+    <!-- ARTICLE -->
+    <article class="blog-article">
+      
+      <!-- INTRO -->
+      <section class="article-section active" id="intro">
+        <h2>¿Qué es Angular?</h2>
+
+        <p>Angular es un framework front-end moderno, desarrollado y mantenido por Google, que permite crear aplicaciones web dinámicas, escalables y estructuradas. Se trata de una herramienta altamente opinada y orientada a la creación de Single Page Applications (SPA) mediante una arquitectura basada en componentes y el uso obligatorio de TypeScript, lo que lo convierte en una solución robusta para proyectos de mediana y gran escala.</p>
+
+        <p>A diferencia de librerías como React, que requieren agregar herramientas externas para lograr una arquitectura completa, Angular incluye todo lo necesario para desarrollar una aplicación profesional desde cero, lo que lo posiciona como una opción ideal para entornos empresariales.</p>
+
+        <h3>✔️ Definición técnica moderna (Angular 17–18)</h3>
+        <p>Angular es un framework:</p>
+        <ul>
+          <li>Basado en componentes</li>
+          <li>Compilado gracias al motor Ivy (y en el futuro, Angular DevMode Compiler y señales reactivas – Signals)</li>
+          <li>Escrito en TypeScript, con tipado estático</li>
+          <li>Altamente modular, organizado en módulos, servicios y componentes</li>
+          <li>Reactive-first, usando RxJS y Signals para reactividad</li>
+          <li>Diseñado para arquitecturas mantenibles, grandes equipos y proyectos a largo plazo</li>
+        </ul>
+        <p>Incluye herramientas integradas como:</p>
+        <ul>
+          <li>Routing</li>
+          <li>HttpClient</li>
+          <li>Reactive Forms</li>
+          <li>Inyección de Dependencias (DI)</li>
+          <li>Testing integrado (Jasmine / Karma / Jest)</li>
+          <li>Soporte para SSR (Server-Side Rendering) y SSG</li>
+          <li>Angular CLI para scaffolding y automatización</li>
+        </ul>
+
+        <h3>🎯 ¿Para qué sirve Angular?</h3>
+        <p>Angular permite construir aplicaciones web altamente interactivas y escalables. Entre sus casos de uso más comunes se encuentran:</p>
+        <ul>
+          <li><strong>💼 Aplicaciones empresariales (ERP/CRM)</strong>
+            <ul>
+              <li>Múltiples módulos</li>
+              <li>Gran cantidad de pantallas</li>
+              <li>Flujos complejos</li>
+              <li>Autenticación, roles, permisos</li>
+            </ul>
+          </li>
+          <li><strong>📊 Dashboards y sistemas administrativos</strong>
+            <ul>
+              <li>Interfaces con alta reactividad</li>
+              <li>Actualizaciones en tiempo real</li>
+              <li>Formularios complejos y validaciones avanzadas</li>
+            </ul>
+          </li>
+          <li><strong>🌐 Aplicaciones SPA con navegación fluida</strong>
+            <ul>
+              <li>Sin recargar la página</li>
+              <li>Gran rendimiento</li>
+              <li>Experiencia tipo aplicación móvil</li>
+            </ul>
+          </li>
+          <li><strong>📱 Aplicaciones multiplataforma con Ionic</strong>
+            <ul>
+              <li>Web + Mobile con una sola base de código</li>
+            </ul>
+          </li>
+          <li><strong>🧩 Proyectos estructurados por equipos grandes</strong>
+            <ul>
+              <li>Arquitectura clara</li>
+              <li>Estándares estrictos</li>
+              <li>Tipado fuerte</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h3>⚛️ Arquitectura Básica (2025)</h3>
+        <p>Angular propone una estructura organizada que facilita el mantenimiento a largo plazo:</p>
+        <div class="code-block"><pre><code class="language-bash">src/
+ ├── app/
+ │   ├── app.module.ts        # Módulo raíz
+ │   ├── components/          # Componentes UI
+ │   ├── pages/               # Páginas o vistas completas
+ │   ├── services/            # Lógica de negocio / conexiones API
+ │   ├── models/              # Interfaces y clases
+ │   ├── guards/              # Protección de rutas
+ │   ├── directives/          # Directivas personalizadas
+ │   ├── pipes/               # Transformadores de datos
+ │   └── utils/               # Funciones y helpers
+ └── assets/                  # Imágenes, íconos, fuentes</code></pre></div>
+
+        <h3>⚙️ Funcionamiento Interno (explicación simple y profunda)</h3>
+        <h4>🔹 Componentes</h4>
+        <p>La unidad básica de UI:</p>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Lógica en TypeScript</li>
+          <li>Ciclos de vida</li>
+        </ul>
+
+        <h4>🔹 Servicios</h4>
+        <p>Clases dedicadas a la lógica que se comparte entre componentes.<br>Ejemplo:</p>
+        <ul>
+          <li>Llamadas a API</li>
+          <li>Manejo de estado</li>
+          <li>Autenticación</li>
+        </ul>
+
+        <h4>🔹 Inyección de dependencias (DI)</h4>
+        <p>Permite que Angular gestione cómo se crean y distribuyen servicios a los componentes.</p>
+
+        <h4>🔹 Reactividad con Signals y RxJS</h4>
+        <p>Angular incluye dos paradigmas:</p>
+        <ul>
+          <li>Signals → Reactividad simple y predecible</li>
+          <li>RxJS → Flujo de datos avanzado, streams, asincronía compleja</li>
+        </ul>
+
+        <h4>🔹 Routing</h4>
+        <p>Permite navegación SPA sin recarga del navegador.</p>
+
+        <h4>🔹 Compilación optimizada con Ivy</h4>
+        <p>Reduce el bundle, mejora la carga y acelera el renderizado.</p>
+
+        <h3>📌 Datos Clave (actualizado a 2025)</h3>
+        <p>Última versión estable: Angular 18</p>
+        <p>Año de creación: 2016 (Angular 2) – reinvención de AngularJS</p>
+        <p>Mantenedor: Google</p>
+        <p>Lenguaje principal: TypeScript</p>
+        <p>Licencia: MIT</p>
+        <p>Uso global: Miles de empresas, incluidas Microsoft, Google, Santander, Deutsche Bank, Netflix Tools, IBM</p>
+
+        <h3>🌟 ¿Por qué Angular sigue siendo relevante en 2025?</h3>
+        <p>El ecosistema Angular es completo, por lo que evita depender de 10 librerías externas como sucede con React.</p>
+        <p>A nivel empresarial, Angular es preferido por su:</p>
+        <ul>
+          <li>Estructura firme</li>
+          <li>Patrón de diseño claro</li>
+          <li>Estabilidad</li>
+          <li>Backward compatibility</li>
+          <li>Roadmap sólido</li>
+        </ul>
+        <p>Además, Angular está adoptando nuevas tecnologías modernas como Signals, Hydratation mejorada, SSR rápido, standalone components, y más.</p>
+
+        <h3>✨ Mini resumen final</h3>
+        <p>Si buscas un framework:</p>
+        <ul>
+          <li>sólido,</li>
+          <li>moderno,</li>
+          <li>muy estructurado,</li>
+          <li>con una arquitectura definida,</li>
+          <li>y pensado para proyectos grandes con muchos colaboradores…</li>
+        </ul>
+        <p>👉 Angular es una de las mejores opciones disponibles en la actualidad.</p>
+      </section>
+
+      <!-- HISTORIA -->
+      <section class="article-section" id="historia">
+        <h2>🕰️ Historia de Angular</h2>
+
+        <p>La historia de Angular es una de las transformaciones más importantes dentro del desarrollo web moderno. Su evolución refleja cómo cambiaron las necesidades de las aplicaciones front-end, cómo maduró el ecosistema JavaScript y cómo Google acompañó estos cambios para ofrecer un framework robusto, modular y preparado para proyectos de gran escala.</p>
+
+        <h3>Los inicios: AngularJS (2009–2010)</h3>
+
+        <p>Angular nació en 2009 como una idea de Miško Hevery, desarrollador de Google, junto con Adam Abrons. Su objetivo inicial no era crear un framework masivo, sino facilitar la creación de aplicaciones complejas en el navegador y simplificar la manipulación del DOM, algo que por entonces era tedioso y propenso a errores.</p>
+
+        <p>El primer lanzamiento público fue AngularJS, también llamado “Angular 1.x”. Este framework proponía una idea altamente innovadora para la época:</p>
+        <ul>
+          <li>Data binding bidireccional, que sincronizaba automáticamente la vista y el modelo.</li>
+          <li>Inyección de dependencias en el front-end, algo casi inexistente en 2010.</li>
+          <li>Templates declarativos con expresiones, permitiendo escribir menos código imperativo.</li>
+          <li>Sistema de scopes y controllers, que organizaba la lógica de la aplicación.</li>
+        </ul>
+        <p>AngularJS se volvió tremendamente popular porque permitía construir Single Page Applications (SPA) con mucha menos complejidad que las alternativas existentes. Las empresas lo adoptaron rápidamente y creó una comunidad enorme.</p>
+        <p>Sin embargo, con el crecimiento del ecosistema y el aumento de las exigencias de rendimiento, AngularJS comenzó a mostrar limitaciones técnicas que no podían resolverse con simples parches.</p>
+
+        <h3>La ruptura y la reescritura total: Angular 2 (2014–2016)</h3>
+
+        <p>Hacia 2014 el equipo tomó una decisión drástica: reescribir Angular desde cero.</p>
+
+        <p>El resultado fue Angular 2, lanzado oficialmente en 2016. Esta nueva versión no era compatible con AngularJS, lo que generó polémica, pero técnicamente era un salto gigantesco:</p>
+        <ul>
+          <li>Se abandona por completo el sistema de scopes y controllers.</li>
+          <li>Se introduce una arquitectura basada en componentes, más cercana a la filosofía moderna de frameworks como React o Vue.</li>
+          <li>Angular adopta TypeScript como lenguaje principal, apostando a un desarrollo más tipado, mantenible y escalable.</li>
+          <li>Se incorpora un sistema de módulos (NgModules) para estructurar mejor grandes aplicaciones.</li>
+          <li>Se mejora sustancialmente el rendimiento y la forma en que se procesa la vista.</li>
+        </ul>
+        <p>La transición fue difícil para muchos proyectos, pero marcó el inicio de la “Angular moderno”, más robusto y empresarial.</p>
+
+        <h3>Período de estabilización y expansión (2016–2019)</h3>
+
+        <p>A partir de Angular 2, el equipo adoptó un calendario de lanzamientos predecible con nuevas versiones cada seis meses, manteniendo compatibilidad hacia adelante y ofreciendo herramientas oficiales de migración.</p>
+
+        <p>En estos años aparecieron mejoras clave:</p>
+        <ul>
+          <li>Angular CLI, que estandarizó la creación y estructura de proyectos.</li>
+          <li>Mejoras en el router, formularios reactivos y lazy loading.</li>
+          <li>Compilación AoT (Ahead of Time) como opción recomendada.</li>
+          <li>Optimización del bundle y herramientas de análisis de rendimiento.</li>
+        </ul>
+        <p>Angular empezó a posicionarse como una herramienta ideal para equipos grandes gracias a su estructura clara, estandarización y documentación extensa.</p>
+
+        <h3>La revolución interna: Ivy (2019–2020)</h3>
+
+        <p>Uno de los cambios más importantes en la historia reciente de Angular fue la introducción de Ivy, un nuevo motor de compilación y renderizado que reemplazó la arquitectura View Engine.</p>
+
+        <p>Ivy representó:</p>
+        <ul>
+          <li>Compilación más rápida.</li>
+          <li>Mejor tree-shaking, resultando en bundles más pequeños.</li>
+          <li>Depuración más clara y mensajes de error más detallados.</li>
+          <li>Base técnica para nuevas APIs reactivas más eficientes.</li>
+          <li>Mejoras sustanciales en tiempo de carga y rendimiento general.</li>
+        </ul>
+        <p>Cuando Ivy se convirtió en el renderer por defecto en Angular 9 (2020), marcó un antes y un después en la experiencia de desarrollo.</p>
+
+        <h3>La era moderna: componentes standalone, signals y una DX simplificada (2021–2025)</h3>
+
+        <p>Con Ivy ya asentado, Angular avanzó hacia una modernización progresiva de su ecosistema.</p>
+
+        <p>Entre los cambios recientes más destacados:</p>
+        <h4>🔹 Standalone Components</h4>
+        <p>Permitieron crear componentes sin necesidad de NgModules, simplificando proyectos nuevos y reduciendo complejidad. Aceleró el onboarding de nuevos desarrolladores y eliminó mucha configuración redundante.</p>
+        <h4>🔹 Signals</h4>
+        <p>Una nueva forma de manejar la reactividad, inspirada en modelos eficientes como los de SolidJS, Svelte y frameworks reactivos más modernos. Signals:</p>
+        <ul>
+          <li>Reducen renders innecesarios.</li>
+          <li>Ofrecen reactividad fina y predecible.</li>
+          <li>Se integran de forma nativa en Angular gracias a Ivy.</li>
+        </ul>
+        <p>Esto posiciona a Angular dentro de la nueva generación de frameworks altamente performantes.</p>
+        <h4>🔹 SSR e Hydration mejorado</h4>
+        <p>Angular potenció su soporte para Server-Side Rendering y Hydration, fundamentales para SEO y métricas Core Web Vitals. Incorporó mejoras como:</p>
+        <ul>
+          <li>Hydration progresivo.</li>
+          <li>Mejor compatibilidad con aplicaciones híbridas (islas, prerender, streaming).</li>
+          <li>Integración más fluida con herramientas modernas.</li>
+        </ul>
+        <h4>🔹 Reducción de complejidad y APIs más limpias</h4>
+        <p>El equipo continúa eliminando APIs antiguas, simplificando patrones y ofreciendo una DX más elegante:</p>
+        <ul>
+          <li>Eliminación gradual de NgModules.</li>
+          <li>Documentación reescrita con foco en principiantes.</li>
+          <li>Nuevas plantillas más ligeras generadas por el CLI.</li>
+          <li>Deprecación de sintaxis antiguas para favoreces las nuevas APIs.</li>
+        </ul>
+
+        <h3>Angular en 2025: versión 20 y roadmap sólido</h3>
+
+        <p>Para 2025 Angular ya cuenta con más de una década de evolución. Su versión actual (v20) se apoya en:</p>
+        <ul>
+          <li>El ecosistema más estable de su historia.</li>
+          <li>Herramientas de migración que facilitan upgrades sin dolor.</li>
+          <li>Un enfoque cada vez más moderno, basado en simplicidad, velocidad y reactividad controlada.</li>
+          <li>Integraciones pensadas para grandes aplicaciones, pero también para proyectos personales.</li>
+        </ul>
+        <p>El roadmap público del equipo muestra una prioridad clara: seguir modernizando Angular sin romper el ecosistema existente, garantizando estabilidad a empresas y desarrolladores.</p>
+      </section>
+
+      <!-- VENTAJAS -->
+      <section class="article-section" id="ventajas">
+        <h2>Ventajas de Angular</h2>
+        
+        <h3>1. Framework Completo</h3>
+        <p>Angular es una solución integral. Incluye:</p>
+        <ul>
+          <li>Enrutamiento (Router)</li>
+          <li>Gestión de formularios (Reactive Forms)</li>
+          <li>Cliente HTTP (HttpClient)</li>
+          <li>Testing (Jasmine, Karma)</li>
+          <li>CLI profesional (Angular CLI)</li>
+        </ul>
+
+        <h3>2. TypeScript Nativo</h3>
+        <p>TypeScript es obligatorio en Angular, proporcionando:</p>
+        <ul>
+          <li><strong>Tipado estático:</strong> Detección de errores en tiempo de compilación</li>
+          <li><strong>Mejor autocompletado:</strong> IDEs entienden el código mejor</li>
+          <li><strong>Refactoring seguro:</strong> Cambios sin miedo a romper cosas</li>
+          <li><strong>Documentación viva:</strong> Los tipos sirven como documentación</li>
+        </ul>
+
+        <h3>3. Rendimiento Optimizado</h3>
+        <ul>
+          <li>Ivy compiler: Compilación más rápida</li>
+          <li>Change detection eficiente</li>
+          <li>Tree-shaking automático</li>
+          <li>Lazy loading de módulos</li>
+        </ul>
+
+        <h3>4. Arquitectura Escalable</h3>
+        <p>Angular incentiva mejores prácticas:</p>
+        <ul>
+          <li>Estructura modular clara</li>
+          <li>Separación de responsabilidades</li>
+          <li>Inyección de dependencias</li>
+          <li>Fácil de mantener en proyectos grandes</li>
+        </ul>
+
+        <h3>5. Comunidad y Soporte</h3>
+        <ul>
+          <li>Respaldado por Google</li>
+          <li>Actualizaciones regulares cada 6 meses</li>
+          <li>Comunidad activa y documentación extensa</li>
+          <li>Muchas librerías de terceros</li>
+        </ul>
+
+        <div class="highlight-box">
+          <strong>✅ Ideal para:</strong> Aplicaciones empresariales, sistemas grandes, equipos con experiencia en TypeScript
+        </div>
+      </section>
+
+      <!-- DESVENTAJAS -->
+      <section class="article-section" id="desventajas">
+        <h2>Desventajas de Angular</h2>
+        
+        <h3>1. Curva de Aprendizaje Pronunciada</h3>
+        <p>Angular es complejo y tiene muchos conceptos:</p>
+        <ul>
+          <li>Decoradores (TypeScript)</li>
+          <li>Inyección de dependencias</li>
+          <li>RxJS y Observables</li>
+          <li>Módulos y providers</li>
+          <li>Ciclos de vida de componentes</li>
+        </ul>
+
+        <h3>2. Tamaño de Bundle Inicial</h3>
+        <ul>
+          <li>Angular pesa más que alternatives como React o Vue</li>
+          <li>Bundle inicial puede ser de 500KB+ minificado</li>
+          <li>Impacta en velocidad de carga inicial</li>
+        </ul>
+
+        <h3>3. Rigidez y Opiniones Fuertes</h3>
+        <p>Angular impone una forma "correcta" de hacer las cosas:</p>
+        <ul>
+          <li>Menos flexibilidad que React</li>
+          <li>Mayor curva de aprendizaje para cambiar paradigmas</li>
+          <li>Menos libertad en la arquitectura</li>
+        </ul>
+
+        <h3>4. RxJS Complexity</h3>
+        <ul>
+          <li>Los Observables pueden ser difíciles de entender</li>
+          <li>Memory leaks si no se manejan suscripciones correctamente</li>
+          <li>Debugging más complicado</li>
+        </ul>
+
+        <h3>5. Verbosidad del Código</h3>
+        <p>Angular requiere más código que alternativas:</p>
+        <ul>
+          <li>Más boilerplate</li>
+          <li>Más decoradores y anotaciones</li>
+          <li>Archivos más largos en general</li>
+        </ul>
+
+        <div class="highlight-box">
+          <strong>⚠️ No es ideal para:</strong> Proyectos pequeños, equipos principiantes, prototipos rápidos
+        </div>
+      </section>
+
+      <!-- CARACTERÍSTICAS -->
+      <section class="article-section" id="caracteristicas">
+        <h2>⚙️ Características de Angular</h2>
+
+        <p>Angular destaca dentro del ecosistema JavaScript por ser un framework completo, estructurado y diseñado para crear aplicaciones web robustas, escalables y de larga vida útil. A diferencia de otras librerías que requieren combinar múltiples dependencias, Angular ofrece “todo incluido” desde el primer momento: arquitectura, herramientas, reactividad, testing, routing, formularios y compilación optimizada.</p>
+
+        <p>A continuación, se presentan sus principales características.</p>
+
+        <h3>1. Arquitectura basada en componentes</h3>
+
+        <p>La arquitectura de Angular gira en torno a los componentes, piezas independientes que contienen su propia lógica, vista y estilo. Cada componente representa una parte de la interfaz, lo que facilita la modularidad y reutilización.</p>
+
+        <p>Características clave:</p>
+        <ul>
+          <li>Separan responsabilidades: vista, lógica y estilos encapsulados.</li>
+          <li>Fomentan la reutilización en toda la aplicación.</li>
+          <li>Facilitan el mantenimiento y testing individual.</li>
+        </ul>
+        <p>Es una estructura clara y escalable que se adapta muy bien a proyectos grandes.</p>
+
+        <h3>2. Standalone Components (componentes sin módulos)</h3>
+
+        <p>Una de las mejoras modernas más importantes.
+        Desde Angular 15 es posible crear componentes sin necesidad de NgModules, lo cual simplifica enormemente la estructura.</p>
+
+        <p>Beneficios:</p>
+        <ul>
+          <li>Menos archivos por cada funcionalidad.</li>
+          <li>Menos configuración a la hora de comenzar un proyecto.</li>
+          <li>API más limpia y más cercana a la simplicidad de frameworks modernos.</li>
+          <li>Menos barreras de entrada para nuevos desarrolladores.</li>
+        </ul>
+        <p>Hoy son la forma recomendada para crear nuevos proyectos.</p>
+
+        <h3>3. Decorators (Decoradores)</h3>
+
+        <p>Los decoradores son una parte esencial de Angular. Se trata de anotaciones que permiten agregar metadatos a clases, propiedades o métodos.</p>
+
+        <p>Ejemplos:</p>
+        <ul>
+          <li>@Component para definir un componente.</li>
+          <li>@Injectable para servicios.</li>
+          <li>@Input y @Output para comunicación entre componentes.</li>
+          <li>@Directive para crear directivas personalizadas.</li>
+        </ul>
+        <p>Los decoradores hacen que la estructura del framework sea muy clara y declarativa.</p>
+
+        <h3>4. Data Binding (enlace de datos)</h3>
+
+        <p>Angular ofrece varias formas de conectar la vista con la lógica, lo que reduce código y facilita expresividad.</p>
+
+        <p>Tipos principales:</p>
+        <ul>
+          <li>Interpolación → Mostrar valores en plantillas.</li>
+          <li>Property binding → Pasar info del componente a la vista.</li>
+          <li>Event binding → Escuchar eventos del usuario.</li>
+          <li>Two-way binding → Sincronización automática (usado con formularios).</li>
+        </ul>
+        <p>Este conjunto permite interfaces dinámicas sin escribir lógica innecesaria.</p>
+
+        <h3>5. Inyección de Dependencias (DI) integrada</h3>
+
+        <p>Una de las fortalezas históricas de Angular.
+        Su sistema de inyección de dependencias es robusto y muy flexible.</p>
+
+        <p>Ventajas:</p>
+        <ul>
+          <li>Permite escribir servicios reutilizables.</li>
+          <li>Facilita la escalabilidad en proyectos corporativos.</li>
+          <li>Hace el testing más sencillo gracias a los mocks.</li>
+          <li>Reduce el acoplamiento entre distintas partes de la app.</li>
+        </ul>
+        <p>Es uno de los pilares que más diferencia a Angular de otras librerías.</p>
+
+        <h3>6. Signals (Reactividad moderna)</h3>
+
+        <p>Introducidos recientemente como parte de la evolución de Angular hacia una reactividad más eficiente.</p>
+
+        <p>Características:</p>
+        <ul>
+          <li>Reactividad fina y predecible.</li>
+          <li>Evita renders innecesarios.</li>
+          <li>Integración nativa gracias al motor Ivy.</li>
+          <li>Ideal para optimizar componentes grandes.</li>
+        </ul>
+        <p>Los signals son una alternativa moderna al async pipe y a ciertos patrones basados en RxJS.</p>
+
+        <h3>7. RxJS y Programación Reactiva</h3>
+
+        <p>Angular integra de forma nativa RxJS, una librería para manejar flujos de datos asíncronos.</p>
+
+        <p>Aporta:</p>
+        <ul>
+          <li>Manejo avanzado de eventos, timers, datos remotos, streams, etc.</li>
+          <li>Operadores potentes como map, switchMap, debounceTime, etc.</li>
+          <li>Control fino del ciclo de vida del componente.</li>
+        </ul>
+        <p>En aplicaciones complejas, RxJS es uno de los aliados más importantes.</p>
+
+        <h3>8. Angular CLI</h3>
+
+        <p>La CLI es una herramienta oficial que automatiza tareas esenciales:</p>
+        <ul>
+          <li>Crear componentes, servicios, pipes y módulos.</li>
+          <li>Configurar builds, optimizaciones y entornos.</li>
+          <li>Ejecutar tests y linting.</li>
+          <li>Generar proyectos con buenas prácticas preconfiguradas.</li>
+          <li>Deploy rápido gracias a comandos integrados.</li>
+        </ul>
+        <p>La CLI convierte a Angular en uno de los frameworks más productivos del mercado.</p>
+
+        <h3>9. Router avanzado</h3>
+
+        <p>El sistema de routing de Angular es uno de los más completos:</p>
+        <ul>
+          <li>Lazy loading.</li>
+          <li>Rutas anidadas.</li>
+          <li>Guards para protección de rutas.</li>
+          <li>Resolvers para cargar datos antes de entrar a una vista.</li>
+          <li>Parametrización avanzada.</li>
+        </ul>
+        <p>Esto facilita la creación de aplicaciones SPA muy complejas.</p>
+
+        <h3>10. Formularios poderosos: Template y Reactive Forms</h3>
+
+        <p>Angular ofrece dos sistemas de formularios según la necesidad:</p>
+        <ul>
+          <li><strong>Template-Driven Forms</strong>
+            <ul>
+              <li>Más simple.</li>
+              <li>Ideal para formularios pequeños.</li>
+              <li>Validaciones declarativas en la plantilla.</li>
+            </ul>
+          </li>
+          <li><strong>Reactive Forms</strong>
+            <ul>
+              <li>Más controlado y escalable.</li>
+              <li>Validaciones programáticas.</li>
+              <li>Manejo avanzado de estados del formulario.</li>
+              <li>Perfecto para apps empresariales.</li>
+            </ul>
+          </li>
+        </ul>
+        <p>Pocos frameworks tienen un sistema de formularios tan robusto.</p>
+
+        <h3>11. Ivy: compilación y rendimiento mejorado</h3>
+
+        <p>Ivy es el motor moderno de Angular que aporta:</p>
+        <ul>
+          <li>Bundles más pequeños.</li>
+          <li>Compilación incremental.</li>
+          <li>Mejor tree-shaking.</li>
+          <li>Debugging más claro.</li>
+          <li>Base técnica para features modernas como signals o standalone components.</li>
+        </ul>
+        <p>Es una de las razones por las que Angular volvió a ganar velocidad y modernidad.</p>
+
+        <h3>12. Server-Side Rendering (SSR) y Hydration</h3>
+
+        <p>Angular tiene soporte potente para SSR (Angular Universal):</p>
+        <ul>
+          <li>Mejor SEO.</li>
+          <li>Mejor rendimiento inicial.</li>
+          <li>Hydration progresivo que convierte HTML estático en componentes interactivos.</li>
+          <li>Mayor compatibilidad con proyectos de alto tráfico.</li>
+        </ul>
+        <p>La integración con SSR se volvió más fluida y moderna en versiones recientes.</p>
+
+        <h3>13. Herramientas de testing integradas</h3>
+
+        <p>Angular incluye soporte nativo para testing:</p>
+        <ul>
+          <li>Unit tests con Jasmine y Karma.</li>
+          <li>Testeos de integración.</li>
+          <li>Herramientas automáticas generadas por la CLI.</li>
+          <li>TestBed para simular módulos y componentes.</li>
+        </ul>
+        <p>Es uno de los frameworks más completos en materia de testeo.</p>
+
+        <h3>14. Documentación extensa y ecosistema empresarial</h3>
+
+        <p>Angular cuenta con:</p>
+        <ul>
+          <li>Documentación oficial muy completa.</li>
+          <li>Roadmap público.</li>
+          <li>Buenas prácticas definidas.</li>
+          <li>Estructura estándar que facilita trabajo en equipos grandes.</li>
+        </ul>
+        <p>Esta previsibilidad es una de las razones por las que tantas empresas lo eligen.</p>
+
+        <h3>🔚 Conclusión</h3>
+
+        <p>Angular destaca por ofrecer una solución integral, con arquitectura sólida, herramientas oficiales, reactividad avanzada, SSR moderno, formularios potentes y un router extremadamente flexible. No es solo un framework para “hacer cosas rápido”, sino una plataforma completa diseñada para soportar proyectos complejos durante muchos años.</p>
+      </section>
+
+      <!-- COMPARACIÓN -->
+      <section class="article-section" id="comparacion">
+        <h2> Angular vs React vs Vue</h2>
+        
+        <h3>Comparativa General</h3>
+        <table class="comparison-table">
+          <tr class="table-header">
+            <th>Aspecto</th>
+            <th>Angular</th>
+            <th>React</th>
+            <th>Vue</th>
+          </tr>
+          <tr>
+            <td><strong>Lenguaje</strong></td>
+            <td>TypeScript (obligatorio)</td>
+            <td>JavaScript (opcional TS)</td>
+            <td>JavaScript (opcional TS)</td>
+          </tr>
+          <tr>
+            <td><strong>Curva de Aprendizaje</strong></td>
+            <td>🔴 Pronunciada</td>
+            <td>🟡 Moderada</td>
+            <td>🟢 Suave</td>
+          </tr>
+          <tr>
+            <td><strong>Bundle Size</strong></td>
+            <td>🔴 Grande (~500KB)</td>
+            <td>🟡 Medio (~150KB)</td>
+            <td>🟢 Pequeño (~100KB)</td>
+          </tr>
+          <tr>
+            <td><strong>Flexibilidad</strong></td>
+            <td>🟡 Rigido</td>
+            <td>🟢 Flexible</td>
+            <td>🟢 Flexible</td>
+          </tr>
+          <tr>
+            <td><strong>Performance</strong></td>
+            <td>🟢 Excelente</td>
+            <td>🟢 Excelente</td>
+            <td>🟢 Excelente</td>
+          </tr>
+          <tr>
+            <td><strong>Comunidad</strong></td>
+            <td>🟢 Grande</td>
+            <td>🟢 Muy Grande</td>
+            <td>🟡 Grande</td>
+          </tr>
+        </table>
+
+        <h3>¿Cuándo Elegir Cada Uno?</h3>
+        <ul>
+          <li><strong>Angular:</strong> Proyectos grandes, equipos grandes, aplicaciones empresariales</li>
+          <li><strong>React:</strong> Máxima flexibilidad, proyectos medianos a grandes, ecosistema extendido</li>
+          <li><strong>Vue:</strong> Equipo pequeño, aprendizaje rápido, prototipos, aplicaciones medianas</li>
+        </ul>
+      </section>
+
+    </article>
+
+    <!-- RIGHT SIDEBAR - INFO -->
+    <aside class="blog-info">
+      <div class="info-card">
+        <h4>📊 Lectura</h4>
+        <p id="readingProgress">0% completado</p>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressBar"></div>
+        </div>
+      </div>
+
+
+      <div class="info-card">
+        <h4>🎯 Sección Actual</h4>
+        <p id="currentSection">¿Qué es Angular?</p>
+      </div>
+    </aside>
+
+  </div>
+
+  <footer class="footer-min">
+        <div class="footer-content">
+          <p class="footer-text">© Created by Agustin Ramirez</p>
+          
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/in/agustinramirez06" target="_blank" rel="noopener noreferrer" class="social-icon" title="Linkedin">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="https://www.instagram.com/agustinramirez06" target="_blank" rel="noopener noreferrer" class="social-icon" title="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/2241568193" target="_blank" rel="noopener noreferrer" class="social-icon" title="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://github.com/agustinramirez06" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </footer>
+
+  <script src="js/blog.js"></script>
+</body>
+</html>

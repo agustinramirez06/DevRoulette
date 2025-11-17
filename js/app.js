@@ -28,6 +28,12 @@ const resultScore = document.getElementById('resultScore');
 const resultLives = document.getElementById('resultLives');
 const restartBtn = document.getElementById('restartBtn');
 const ninjaContainer = document.getElementById('ninjaContainer');
+document.addEventListener('DOMContentLoaded', () => {
+  const shareBtn = document.getElementById('shareResultBtn');
+  if (shareBtn) {
+    shareBtn.addEventListener('click', handleShareResult);
+  }
+});
 
 // Estado del juego
 let score = 0;
@@ -37,22 +43,35 @@ let spinning = false;
 let currentRotation = 0;
 let timerInterval = null;
 
+// Loader control
+function showLoader() {
+  document.getElementById("loader").style.display = "flex";
+}
+
+function hideLoader() {
+  document.getElementById("loader").style.display = "none";
+}
+
+
 // Cargar datos
 async function loadData() {
+  showLoader();
   try {
     const response = await fetch('data/questions.json');
-    // Usamos structuredClone para una copia profunda y evitar problemas de referencia
     originalGameData = await response.json();
     gameData = structuredClone(originalGameData);
-    
+
     renderWheel();
     updateCategoriesList();
   } catch (err) {
     console.error('Error cargando datos:', err);
-    // Fallback en caso de error
     gameData = [];
+  } finally {
+    setTimeout(() => hideLoader(), 600); // mini delay elegante
   }
 }
+
+
 
 function renderWheel() {
   requestAnimationFrame(() => {
@@ -139,7 +158,7 @@ function updateNinja() {
   } else if (score >= HAPPY_NINJA_SCORE) {
     ninjaContainer.textContent = '🤩';
   } else {
-    ninjaContainer.textContent = '🥷';
+    ninjaContainer.textContent = '🧑🏻‍💻';
   }
 }
 
@@ -292,6 +311,7 @@ function showFeedback(correct) {
     
     if (lives <= 0) {
       showResult('Game Over', '💀', false);
+
     } else if (score >= WINNING_SCORE) {
       showResult('¡Ganaste!', '🤩', true);
     } else {
@@ -313,7 +333,7 @@ function showResult(title, avatar, won, customText = '') {
     resultText.textContent = `🎉 ¡Felicidades! Acumulaste ${score} puntos`;
     resultSection.classList.remove('lose');
   } else {
-    resultText.textContent = `Llegaste a ${score} puntos antes de perder todas tus vidas.`;
+    resultText.textContent = `😞Sigue Practicando o la 🤖IA  te Reemplazará. Tu puntuación final es ${score} puntos.`;
     resultSection.classList.add('lose');
   }
   
@@ -321,6 +341,64 @@ function showResult(title, avatar, won, customText = '') {
   questionModal.classList.add('hidden');
   spinBtn.disabled = true;
 }
+
+function handleShareResult() {
+  const popup = document.createElement('div');
+  popup.className = 'share-popup';  // ← Cambiar a 'share-popup'
+  
+  const message = `
+    <div class="share-popup-content">
+      <div class="share-popup-header">
+        <h3>Compartir DevRoulette</h3>
+        <button class="close-share-btn" type="button">✕</button>
+      </div>
+      <div class="share-popup-body">
+        <p style="font-size: 0.9rem; margin-bottom: 15px; text-align: center;">
+          🎡 Te invito a jugar DevRoulette 🔥<br>
+          ¡Probá si podés superar mi puntuación!
+        </p>
+        <div class="share-popup-row">
+          <input id="shareLink" type="text" value="${window.location.href}" readonly />
+          <button id="copyShareBtn" type="button">Copiar</button>
+        </div>
+        <button id="closeSharePopup" class="close-share-btn" type="button">Cerrar</button>
+      </div>
+    </div>
+  `;
+
+  popup.innerHTML = message;
+  document.body.appendChild(popup);
+
+  // Copiar
+  popup.querySelector('#copyShareBtn').addEventListener('click', () => {
+    const input = popup.querySelector('#shareLink');
+    input.select();
+    document.execCommand('copy');
+
+    popup.querySelector('#copyShareBtn').textContent = '✓ ¡Copiado!';
+    setTimeout(() => {
+      popup.querySelector('#copyShareBtn').textContent = 'Copiar';
+    }, 1800);
+  });
+
+  // Cerrar con botón
+  popup.querySelector('#closeSharePopup').addEventListener('click', () => {
+    popup.remove();
+  });
+
+  // Cerrar al clickear fuera
+  popup.addEventListener('click', (e) => {
+    if (e.target === popup) {
+      popup.remove();
+    }
+  });
+
+  // Cerrar
+  popup.querySelector('#closeSharePopup').addEventListener('click', () => {
+    popup.remove();
+  });
+}
+
 
 // Reiniciar juego
 restartBtn.addEventListener('click', () => {

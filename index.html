@@ -4,21 +4,74 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='80'>🎡</text></svg>" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
   <title>DevRoulette - MVP</title>
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
+
+  <div id="loader">
+  <div class="spinner">
+    <div class="spinner1"></div>
+  </div>
+</div>
+
+<!-- HEADER MODULAR -->
+<header class="main-header">
+  <!-- LOGO Y TITULO IZQUIERDA -->
+  <div class="header-left">
+    <div class="logo-container">
+      <span class="logo-icon">🎡</span>
+      <div class="logo-text">
+        <h1 class="logo-title">DevRoulette</h1>
+        <p class="logo-subtitle">La Ruleta De Los Desarrolladores</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAV CENTRO -->
+  <nav class="header-nav">
+    <a href="blog.html" class="nav-link" data-page="blog">
+      <span class="nav-icon">📚</span>
+      <span class="nav-text">Blog</span>
+    </a>
+    <a href="index.html" class="nav-link" data-page="quiz">
+      <span class="nav-icon">🎡</span>
+      <span class="nav-text">DevRoulette</span>
+    </a>
+  </nav>
+
+  <!-- ACCIONES DERECHA -->
+  <div class="header-right">
+    <button class="btn-share" id="shareResultBtn" title="Compartir">
+      <span class="share-icon">📤</span>
+      <span class="share-text">Compartir</span>
+    </button>
+    <button class="btn-menu" id="menuBtn" title="Menú">
+      <span class="menu-icon">☰</span>
+    </button>
+  </div>
+
+  <!-- MENU RESPONSIVE F-->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="blog.html" class="mobile-nav-link" data-page="blog">
+      <span>📚 Inicio</span>
+    </a>
+    <a href="index.html" class="mobile-nav-link" data-page="quiz">
+      <span>🎯 DevRoulette</span>
+    </a>
+    <button class="mobile-share-btn" id="mobileShareBtn">
+      <span>📤 Compartir</span>
+    </button>
+  </div>
+</header>
+
   <main class="container">
-    <!-- HEADER CON STATS -->
-    <header class="header">
       <div class="stats">
         <div class="stat">
           <span class="stat-label">Puntos</span>
           <span class="stat-value" id="score">0</span>
         </div>
-      </div>
-      <h1>🎡 DevRoulette</h1>
-      <div class="stats">
         <div class="stat">
           <span class="stat-label">Vidas</span>
           <div class="lives-container" id="livesContainer">
@@ -28,13 +81,12 @@
           </div>
         </div>
       </div>
-    </header>
 
     <!-- GAME AREA -->
     <section class="game-area" id="gameArea">
       <!-- LEFT: WHEEL -->
       <div class="wheel-section">
-        <div class="ninja-container" id="ninjaContainer">🥷</div>
+        <div class="ninja-container" id="ninjaContainer">🧑🏻‍💻</div>
         <div class="wheel-wrap">
           <div class="wheel-outer-ring"></div>
           <div class="wheel-lights" id="wheelLights"></div>
@@ -77,28 +129,51 @@
 
     <!-- RESULT SCREEN MODAL -->
     <div id="resultModal" class="modal hidden">
-      <div class="modal-overlay"></div>
-      <section id="resultSection" class="result">
-        <h2 id="resultTitle">¡Ganaste!</h2>
-        <div id="resultAvatar" class="avatar">🥷</div>
-        <div class="result-stats">
-          <div class="result-stat">
-            <div class="result-stat-label">Puntos</div>
-            <div class="result-stat-value" id="resultScore">0</div>
-          </div>
-          <div class="result-stat">
-            <div class="result-stat-label">Vidas Restantes</div>
-            <div class="result-stat-value" id="resultLives">0</div>
-          </div>
-        </div>
-        <p class="result-text" id="resultText"></p>
-        <button id="restartBtn" class="btn">🔄 Jugar de Nuevo</button>
-      </section>
+  <div class="modal-overlay"></div>
+  <section id="resultSection" class="result">
+    <h2 id="resultTitle">¡Ganaste!</h2>
+    <div id="resultAvatar" class="avatar">🧑🏻‍💻</div>
+    <div class="result-stats">
+      <div class="result-stat">
+        <div class="result-stat-label">Puntos</div>
+        <div class="result-stat-value" id="resultScore">0</div>
+      </div>
+      <div class="result-stat">
+        <div class="result-stat-label">Vidas Restantes</div>
+        <div class="result-stat-value" id="resultLives">0</div>
+      </div>
+    </div>
+    <p class="result-text" id="resultText"></p>
+    
+    <!-- BOTONES DE ACCIÓN -->
+    <div class="result-actions">
+      <button id="restartBtn" class="btn btn-primary">🔄 Jugar de Nuevo</button>
+    </div>
+  </section>
+</div>
+
     </div>
 
-    <footer>
-      <small>DevRoulette MVP — HTML/CSS/JS | 2025</small>
-    </footer>
+    <footer class="footer-min">
+        <div class="footer-content">
+          <p class="footer-text">© Created by Agustin Ramirez</p>
+          
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/in/agustinramirez06" target="_blank" rel="noopener noreferrer" class="social-icon" title="Linkedin">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="https://www.instagram.com/agustinramirez06" target="_blank" rel="noopener noreferrer" class="social-icon" title="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/2241568193" target="_blank" rel="noopener noreferrer" class="social-icon" title="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://github.com/agustinramirez06" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </footer>
   </main>
 
   <script src="js/app.js"></script>
